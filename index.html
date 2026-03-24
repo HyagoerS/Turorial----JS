@@ -9,13 +9,13 @@
 <body>
     
     <script>
-        //Questão 1 - Criar um objeto 
+    /*    //Questão 1 - Criar um objeto 
     const professor = {
     nome: "March",
     disciplina: "Progamação Estruturada",
     tempoDeExperiencia: 10
     };
-    /*    //Questão 2 - Acessa as propriedades
+       //Questão 2 - Acessa as propriedades
         //Acessar o valor de professor de 2 modos
     console.log(professor.disciplina);
     console.log(professor['disciplina']);
@@ -38,7 +38,7 @@
 
         //Questão 4 - Defini objetos
         //Criar um objeto livro
-    const artigo = {
+    const livro = {
         titulo: "Make Your Bed",
         autor: "William H. McRaven",
         ano: 2014,
@@ -46,7 +46,7 @@
             console.log(`Título: ${this.titulo}, Autor: ${this.autor}, Ano: ${this.ano}`);
         }
     };
-    console.log(artigo)
+    console.log(livro)
 
         //Questão 5 - Arrays de objetos
         //Criar um array com três artigos
@@ -69,9 +69,49 @@
         console.log(`${pedido.Lanche} - ${pedido.tipo} (${pedido.preco})`)
 
     };*/
+        //Questão 7 Função construtora
+        //Criar funcções construtoras para Aluno, Professor, Livro e Artigo
+    function Aluno(nome, idade){
+        this.nome = nome;
+        this.idade = idade;
+        this.cumprimento = function(){
+            console.log(`Olá, meu nome é ${this.nome}, e tenho ${this.idade} anos`);
+        };  
+    };
+    const aluno = new Aluno("João", 25);
+    aluno.cumprimento();
 
+    function Professor(nome, disciplina){
+        this.nome = nome;
+        this.disciplina = disciplina;
+        this.falar = function(){
+            console.log(`Olá, meu nome é ${this.nome}, ministro a disciplina de ${this.disciplina}`)
+        };
+    };
+    const professor = new Professor("André", "Programação Estruturada");
+    professor.falar();
 
+    function Livro(titulo, autor, ano_publicacao){
+        this.titulo = titulo;
+        this.autor = autor;
+        this.ano_publicacao = ano_publicacao;
+        this.exibir = function(){
+            console.log(`Descrição do livro interessado - Titulo: ${this.titulo}, Autor: ${this.autor}, Ano: ${this.ano_publicacao}`)      
+        };
+    };
+    const livro = new Livro("Maker Your Bed", "William H. McRaven", 2014);
+    livro.exibir();
 
+    function Artigo(titulo, pesquisador ,ano){
+        this.titulo = titulo;
+        this.pesquisador = pesquisador;
+        this.ano = ano;
+        this.mostrar = function(){
+            console.log(`Artigo Científico <br> Titulo: ${this.titulo}, pesquisador: ${this.pesquisador}, Ano publicação: ${this.ano}`);
+        };
+    };
+    const artigo = new Artigo("The 2025 AI Index Report","Stanford Institute for Human-Centered AI (HAI) Nestor Maslej" , 2025);
+    artigo.mostrar();
     </script>
 
 </body>

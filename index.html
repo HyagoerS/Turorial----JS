@@ -68,7 +68,7 @@
     for (let pedido of cardapio){
         console.log(`${pedido.Lanche} - ${pedido.tipo} (${pedido.preco})`)
 
-    };*/
+    };
         //Questão 7 Função construtora
         //Criar funcções construtoras para Aluno, Professor, Livro e Artigo
     function Aluno(nome, idade){
@@ -111,7 +111,26 @@
         };
     };
     const artigo = new Artigo("The 2025 AI Index Report","Stanford Institute for Human-Centered AI (HAI) Nestor Maslej" , 2025);
-    artigo.mostrar();
+    artigo.mostrar();*/
+
+        //Questão 8 - Classes
+        //Criar classes para Professor, Livro e Artigo
+    class Professor{
+        constructor(nome, disciplina){
+            this.nome = nome;
+            this.disciplina = disciplina;
+
+        }
+    };
+
+    class Livro{
+        constructor(titulo, autor, ano_publicacao){
+            this.titulo = titulo;
+            this.autor = autor;
+            this.ano_publicacao = ano_publicacao;
+
+        }
+    };
     </script>
 
 </body>
